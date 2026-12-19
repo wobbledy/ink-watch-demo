@@ -40,7 +40,7 @@ const Home = () => {
             />
           )}
         </div>
-        <div>
+        <div className="col-12 col-md-10 mb-3">
           <GoogleMaps />
         </div>
       </div>

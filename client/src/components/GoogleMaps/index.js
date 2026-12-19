@@ -6,8 +6,15 @@ import { Map, GoogleApiWrapper, InfoWindow, Marker } from 'google-maps-react';
 console.log(process.env.REACT_APP_GOOGLE_MAPS_API)
 
 const mapStyles = {
-    width: '300px',
-    height: '500px'
+    width: '100%',
+    height: '100%'
+};
+
+// Keeps the map inside its box instead of spreading across the page
+const containerStyles = {
+    position: 'relative',
+    width: '100%',
+    height: '400px'
 };
 export class MapContainer extends Component {
     state = {
@@ -41,6 +48,7 @@ export class MapContainer extends Component {
                 google={this.props.google}
                 zoom={14}
                 style={mapStyles}
+                containerStyle={containerStyles}
                 initialCenter={
                     {
                         lat: 32.2257,
