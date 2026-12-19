@@ -1786,3 +1786,26 @@ label form [type='radio'] {
   
   margin-top: 10px;
 }
+/* Lines up the header buttons (links and buttons sat at different heights) */
+.header .btn {
+  vertical-align: middle;
+}
+
+/* Smaller screens: stack the title, logo and buttons so they don't overlap */
+@media screen and (max-width: 991px) {
+  .header {
+    background-size: auto 150px;
+    background-position: center 80px;
+  }
+
+  .header h1 {
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+  }
+
+  .header .container {
+    padding-top: 230px;
+    flex-wrap: wrap;
+  }
+}
