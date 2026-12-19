@@ -1786,6 +1786,80 @@ label form [type='radio'] {
   
   margin-top: 10px;
 }
+/* Warm off-white page so the black header and cards pop */
+body {
+  background-color: #faf7f2;
+}
+
+/* Box around the new post form */
+.post-form-box {
+  background-color: white;
+  border: 2px solid blanchedalmond;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.post-form-box textarea {
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post-form-box textarea:focus {
+  outline: none;
+  border-color: goldenrod;
+  box-shadow: 0 0 0 3px rgba(218, 165, 32, 0.25);
+}
+
+/* Post cards: rounded, with a gold edge and a lift on hover */
+.post-card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  border-top: 4px solid goldenrod;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+.post-card .card-header {
+  border-radius: 0;
+}
+
+/* Puts the post buttons side by side */
+.post-card .button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0 1rem 1rem;
+  background-color: white;
+}
+
+.post-card .button-group .btn {
+  padding: 0.8rem 1.5rem;
+  margin: 0;
+}
+
+.post-card .delete-post-button {
+  margin-top: 0;
+}
+
+/* Footer matches the black and gold header */
+.site-footer {
+  background-color: black;
+  color: blanchedalmond;
+  margin-top: 2rem;
+}
+
+.site-footer h4 {
+  color: blanchedalmond;
+}
+
 /* Lines up the header buttons (links and buttons sat at different heights) */
 .header .btn {
   vertical-align: middle;
