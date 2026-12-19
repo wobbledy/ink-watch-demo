@@ -23,8 +23,7 @@ const Home = () => {
     <main>
       <div className="flex-row justify-center">
         <div
-          className="col-12 col-md-10 mb-3 p-3"
-          style={{ borderRadius: '6px', borderColor: 'blanchedalmond', borderStyle: 'inset', borderWidth: 'thick', }}
+          className="col-12 col-md-10 mb-3 p-4 post-form-box"
         >
           <PostForm />
         </div>
@@ -34,7 +33,7 @@ const Home = () => {
           ) : (
             <PostList
               posts={posts}
-              title="Some Feed for Post(s)..."
+              title="Latest Ink"
               onDeletePost={handleDeletePost}
               onDeleteComment={handleDeleteComment}
             />

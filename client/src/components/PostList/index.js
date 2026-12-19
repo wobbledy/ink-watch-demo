@@ -39,18 +39,13 @@ const PostList = ({
         posts.map((post) => (
           <div
             key={post._id}
-            className="card mb-3"
-            style={{
-              borderRadius: '8px',
-              boxShadow: '0 4px 8px #e64c66',
-            }}
+            className="card mb-4 post-card"
           >
             <h4
               className="card-header bg-primary text-white p-3 m-0"
               style={{
                 fontSize: '1.2rem',
                 backgroundColor: 'black',
-                borderRadius: '8px',
               }}
             >
 
